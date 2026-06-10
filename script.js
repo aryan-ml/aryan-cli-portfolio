@@ -152,7 +152,10 @@ Technical Highlights:
 
 Impact:
 • 1st Place – Technical Exhibition
-• Demonstrated non-contact audio capture system`
+• Demonstrated non-contact audio capture system
+
+GitHub: <a href="https://github.com/aryan-ml/Laser-Microphone" target="_blank" class="project-link">github.com/aryan-ml/Laser-Microphone</a>
+`
 },
 
   }
