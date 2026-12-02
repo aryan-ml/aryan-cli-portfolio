@@ -1,0 +1,15 @@
+/* Only loaded while JavaScript is disabled. */
+html,
+body {
+  height: auto;
+  min-height: 100%;
+  overflow: visible;
+}
+
+#terminal {
+  display: none;
+}
+
+.noscript {
+  padding-top: 48px;
+}

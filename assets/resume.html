@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="robots" content="noindex" />
+  <title>Aryan Agrawal — Resume</title>
+  <link rel="stylesheet" href="resume.css" />
+</head>
+<body>
+  <main class="resume">
+    <header class="resume-header">
+      <p class="eyebrow">~/resume</p>
+      <h1>Aryan Agrawal</h1>
+      <p class="role">Computer Vision Researcher / Engineer</p>
+      <p class="contact">
+        <a href="mailto:aryan.agrawal0425@gmail.com">aryan.agrawal0425@gmail.com</a>
+        <span>/</span>
+        <a href="https://github.com/aryan-ml">github.com/aryan-ml</a>
+        <span>/</span>
+        <a href="https://www.linkedin.com/in/aryan-agr/">linkedin.com/in/aryan-agr</a>
+      </p>
+      <p class="contact secondary">Portfolio: aryan-ml.github.io/aryan-cli-portfolio</p>
+    </header>
+
+    <section class="summary">
+      <p>
+        Computer Science undergraduate specialising in Artificial Intelligence and Machine Learning,
+        with a minor in Mathematics. Research Intern in the Department of Computer Science at
+        IIT (BHU). I build and evaluate computer-vision systems, with a focus on visual representation
+        learning, model generalisation and robustness. Working toward Applied Scientist or Research
+        Engineer roles.
+      </p>
+    </section>
+
+    <section>
+      <h2>Education</h2>
+      <div class="entry">
+        <div class="entry-head">
+          <h3>Lovely Professional University</h3>
+          <span>Punjab, India</span>
+        </div>
+        <div class="entry-sub">
+          <span>B.Tech, Computer Science and Engineering — AI/ML Specialisation; Minor in Mathematics</span>
+          <span>Expected June 2027</span>
+        </div>
+        <p class="entry-meta">CGPA: 8.13 / 10</p>
+      </div>
+    </section>
+
+    <section>
+      <h2>Research Experience</h2>
+      <div class="entry">
+        <div class="entry-head">
+          <h3>Research Intern, Department of Computer Science</h3>
+          <span>2026 – Present</span>
+        </div>
+        <div class="entry-sub">
+          <span>IIT (BHU)</span>
+        </div>
+        <ul>
+          <li>Contributing to ongoing machine-learning research; specific project, data and results are not public while the work is under review.</li>
+          <li>Broad research interests: computer vision, federated learning, world models and robust learning.</li>
+          <li>Public output: two manuscripts under review and two patent applications filed.</li>
+        </ul>
+      </div>
+    </section>
+
+    <section>
+      <h2>Research Output</h2>
+      <ul class="plain-list">
+        <li><strong>Two manuscripts under review.</strong> Titles, venues, authorship and results are withheld until publication.</li>
+        <li><strong>Two patent applications filed.</strong> Titles and technical descriptions are confidential; these are applications, not granted patents.</li>
+        <li><strong>Best Poster Award — ICAIIS 2026.</strong> First Prize, Poster Presentation; International Conference on AI in Information Security, Lovely Professional University; poster project: Geofenced Honk Event Detection.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>Selected Projects</h2>
+
+      <div class="project">
+        <div class="entry-head">
+          <h3>DeepFake Detection</h3>
+          <span>Computer Vision / Video-Level Inference</span>
+        </div>
+        <ul>
+          <li>Built a ~33,000-face dataset from FaceForensics++ (C23) using MTCNN, with a video-wise split to prevent leakage.</li>
+          <li>Trained a two-stage fine-tuned ResNet50 with weighted binary cross-entropy; compared HOG, PCA and deep-feature baselines.</li>
+          <li>Held-out test (49 videos, tuned threshold 0.3): frame AUC 0.891, frame accuracy 82.2%, video accuracy 89.8%, video F1 0.839.</li>
+          <li>Built a CPU-inference Streamlit demo. Code: github.com/aryan-ml/DeepFakeDetection</li>
+        </ul>
+      </div>
+
+      <div class="project">
+        <div class="entry-head">
+          <h3>Geofenced Honk Event Detection</h3>
+          <span>Embedded Sensing / Computer Vision</span>
+        </div>
+        <ul>
+          <li>Combined embedded acoustic event detection, GPS/geofencing and event-triggered video analysis.</li>
+          <li>Received First Prize in the Poster Presentation category at ICAIIS 2026. Source code is not public.</li>
+        </ul>
+      </div>
+
+      <div class="project">
+        <div class="entry-head">
+          <h3>Visual Sudoku Solver</h3>
+          <span>Computer Vision / Search</span>
+        </div>
+        <ul>
+          <li>Extracted Sudoku grids from photographs using OpenCV contour detection, thresholding and perspective correction.</li>
+          <li>Recognised digits with a KNN classifier trained on MNIST, then solved puzzles with an animated backtracking algorithm and Tkinter GUI.</li>
+          <li>Code: github.com/aryan-ml/Sudoku-Solver-using-KNN-and-Backtracking</li>
+        </ul>
+      </div>
+
+      <div class="project">
+        <div class="entry-head">
+          <h3>Laser Microphone</h3>
+          <span>Hardware / Optical Sensing</span>
+        </div>
+        <ul>
+          <li>Built a non-contact audio capture system using a laser, photodiode, LM386 amplifier and LM2596 regulator; no microphone in the capture path.</li>
+          <li>Won First Place at a Technical Exhibition. Code and media: github.com/aryan-ml/Laser-Microphone</li>
+        </ul>
+      </div>
+    </section>
+
+    <section>
+      <h2>Technical Skills</h2>
+      <dl class="skills">
+        <div><dt>Programming</dt><dd>Python (hands-on), C++ (working knowledge)</dd></div>
+        <div><dt>Deep Learning</dt><dd>PyTorch, TensorFlow/Keras, CNNs, ResNet, transfer learning, two-stage fine-tuning, weighted losses, augmentation</dd></div>
+        <div><dt>Computer Vision</dt><dd>OpenCV, MTCNN, face extraction, image preprocessing, contour detection, perspective correction, HOG/PCA features, video-level inference</dd></div>
+        <div><dt>Evaluation</dt><dd>scikit-learn, ROC-AUC, F1, confusion matrices, threshold tuning, leakage-aware splits, error analysis</dd></div>
+        <div><dt>Tools</dt><dd>NumPy, Pandas, Matplotlib, Git/GitHub, Jupyter, Google Colab, Linux CLI, Tkinter, Streamlit, Docker (working knowledge)</dd></div>
+        <div><dt>Research</dt><dd>Literature review, experiment design, technical writing; familiarity with federated learning, world models, vision transformers, generative and multimodal learning</dd></div>
+        <div><dt>Currently</dt><dd>Reproducing computer-vision papers; deepening vision transformers, world models and federated learning</dd></div>
+      </dl>
+    </section>
+
+    <section>
+      <h2>Awards &amp; Achievements</h2>
+      <ul class="plain-list compact">
+        <li><strong>Best Poster Award — ICAIIS 2026:</strong> First Prize, Poster Presentation, International Conference on AI in Information Security, LPU.</li>
+        <li><strong>First Place — Technical Exhibition:</strong> Laser Microphone.</li>
+        <li><strong>Sixth Place — Binary Blitz Hackathon:</strong> 300+ teams.</li>
+        <li>State-level swimming; state-level badminton; NCC 'A' Certificate; completed multiple marathons.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>Certifications</h2>
+      <ul class="plain-list compact">
+        <li><strong>CS50's Introduction to Programming with Python</strong> — Harvard University, 2024.</li>
+        <li><strong>Preparing for Google Cloud Certification: Machine Learning Engineer</strong> — Google Cloud / Coursera, November 2023.</li>
+        <li><strong>Supervised Machine Learning: Regression and Classification</strong> — DeepLearning.AI &amp; Stanford Online / Coursera, November 2025.</li>
+      </ul>
+    </section>
+
+    <footer>
+      <span>Aryan Agrawal</span>
+      <span>Last updated: December 2026</span>
+    </footer>
+  </main>
+</body>
+</html>
